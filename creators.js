@@ -6,7 +6,7 @@
 //   gauntlets: { "Gauntlet Name": ["Level"] }, packs: { "Pack Name": ["Level"] }
 //   top1Demon, mostLiked, monthly, mappack, since, bestLevel
 
-const LAST_UPDATED = "November 14th, 2026";
+const LAST_UPDATED = "December 9th, 2026";
 
 const DEFAULT_COLOR = "#e3a63b";
 
